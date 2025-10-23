@@ -32,5 +32,18 @@ final class TestingProjectTests: XCTestCase {
             // Put the code you want to measure the time of here.
         }
     }
-
+    
+    func testWhentheNumberIs42(){
+        //Arrange
+        let vc = ViewController()
+        let expected = 42
+        
+        //Act
+        vc.number = 42
+        
+        //Assert
+        XCTAssertEqual(vc.number, expected)
+    }
+    
 }
+    
